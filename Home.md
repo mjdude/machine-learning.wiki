@@ -6,4 +6,5 @@ This repo contains work associated with machine learning course i'll be working 
 * [Andrew Ng Machine Learning Coursera](https://www.coursera.org/learn/machine-learning)
 * [Andrew Ng Machine Learning Coursera Wiki](https://share.coursera.org/wiki/index.php/ML:Main)
 * [Stanford Course & Resource On Machine Learning](http://cs229.stanford.edu/materials.html)
-* [Install Octage in Ubuntu](http://askubuntu.com/questions/645600/how-to-install-octave-4-0-0-in-ubuntu-14-04)
+* [Install Octave in Ubuntu](http://askubuntu.com/questions/645600/how-to-install-octave-4-0-0-in-ubuntu-14-04)
+* [Octave docmentation](https://www.gnu.org/software/octave/doc/interpreter/)
