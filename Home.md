@@ -22,3 +22,6 @@ Hint: Check out the tutorials for programming assignments
 `sudo apt-add-repository ppa:octave/stable`
 `sudo apt-get update`
 `sudo apt-get install octave`
+
+# Notes & Tutorals
+* [Week2 Notes](https://www.coursera.org/learn/machine-learning/resources/O756o)
