@@ -15,3 +15,10 @@ Hint: Check out the tutorials for programming assignments
 
 * [Tutorials got programming session 1](https://www.coursera.org/learn/machine-learning/resources/O756o)
 * [Test cases for programming sessions](https://www.coursera.org/learn/machine-learning/discussions/all/threads/0SxufTSrEeWPACIACw4G5w)
+
+## Installing Octave
+* [Link to post](http://askubuntu.com/questions/194151/how-do-you-install-the-latest-version-of-gnu-octave/206050#206050)
+
+`sudo apt-add-repository ppa:octave/stable`
+`sudo apt-get update`
+`sudo apt-get install octave`
