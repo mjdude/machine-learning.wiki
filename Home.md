@@ -11,5 +11,7 @@ This repo contains work associated with machine learning course i'll be working 
 * [Algorithm for recommendation system](https://www.quora.com/Which-algorithms-are-used-in-recommender-systems)
 
 # Programming 
-* [Tutorials got programming session 1]
+Hint: Check out the tutorials for programming assignments
+
+* [Tutorials got programming session 1](https://www.coursera.org/learn/machine-learning/resources/O756o)
 * [Test cases for programming sessions](https://www.coursera.org/learn/machine-learning/discussions/all/threads/0SxufTSrEeWPACIACw4G5w)
