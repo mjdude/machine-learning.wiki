@@ -9,3 +9,7 @@ This repo contains work associated with machine learning course i'll be working 
 * [Install Octave in Ubuntu](http://askubuntu.com/questions/645600/how-to-install-octave-4-0-0-in-ubuntu-14-04)
 * [Octave docmentation](https://www.gnu.org/software/octave/doc/interpreter/)
 * [Algorithm for recommendation system](https://www.quora.com/Which-algorithms-are-used-in-recommender-systems)
+
+# Programming 
+* [Tutorials got programming session 1]
+* [Test cases for programming sessions](https://www.coursera.org/learn/machine-learning/discussions/all/threads/0SxufTSrEeWPACIACw4G5w)
