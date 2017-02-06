@@ -1,6 +1,7 @@
 Welcome to the machine-learning wiki!
 
 This repo contains work associated with machine learning course i'll be working on. 
+* Hint: There is a wealth of information in the ML Resources section (More comprehensive notes, unittest, coding tutorials !) Use the resources section and the discussion boards.
 
 # Resources
 * [Andrew Ng Machine Learning Coursera](https://www.coursera.org/learn/machine-learning)
